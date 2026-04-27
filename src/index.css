@@ -1,0 +1,76 @@
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* MAIN CONTAINER */
+div {
+  text-align: center;
+}
+
+/* HEADINGS */
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+/* CARD STYLE (used by both) */
+.cart,
+.counter {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* INPUT */
+input {
+  padding: 8px;
+  width: 65%;
+  margin-right: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4caf50;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* REMOVE BUTTON */
+button:last-of-type {
+  background: #e53935;
+}
+
+button:last-of-type:hover {
+  background: #c62828;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #f1f1f1;
+  border-radius: 6px;
+}
